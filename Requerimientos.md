@@ -8,7 +8,7 @@
 | RQ04 | El sistema calcula una cuota dinámica que escala de forma proporcional la dificultad de la siguiente ronda si se supera el objetivo por un margen amplio. | @sistema |
 | RQ05 | El sistema ofrece elegir una ventaja estratégica al superar la ronda: Money Boost (+50% balance inicial), Clairvoyance (revela el número) o Loss Mitigation (-50% pérdidas). | @jugador |
 | RQ06 | El sistema guarda el progreso de la partida, incluyendo el balance actual y el nivel o ronda alcanzada, para permitir reanudar el juego posteriormente. | @sistema |
-
+| RQ07 | El menú del juego debe incluir una sección o panel informativo que le enseñe al usuario cómo funcionan los multiplicadores y los valores de ganancia de la ruleta según el tipo de apuesta realizada. | @jugador |
 ### Requerimientos Técnicos y Arquitectura
 
 | Código | Descripción | Usuario funcional |
