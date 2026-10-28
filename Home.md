@@ -1,4 +1,5 @@
-Proyecto de juego de ruleta
+# Proyecto de juego de ruleta
+
 Proyecto que utiliza patrón de paquetes y construirá una aplicación que se encargará de la simulación de un juego de ruleta con progresión de cuotas.
 Componentes tecnicos
 
