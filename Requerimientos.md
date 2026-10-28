@@ -1,3 +1,5 @@
+### Requerimientos Funcionales
+
 | Código | Descripción | Usuario funcional |
 | :--- | :--- | :--- |
 | RQ01 | El sistema permite realizar diferentes tipos de apuestas en la ruleta, incluyendo apuestas por número específico, color (rojo/negro) y paridad (par/impar). | @jugador |
