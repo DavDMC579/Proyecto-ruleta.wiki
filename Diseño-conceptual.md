@@ -1,0 +1,1 @@
+<img src="./assets/mermaid-diagram.svg" alt="Diagrama de Arquitectura de la Ruleta" width="100%">
